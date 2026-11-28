@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0509-fibonacci-number) |
+| [0670-maximum-swap](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0670-maximum-swap) |
 | [0728-self-dividing-numbers](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0728-self-dividing-numbers) |
 | [0908-smallest-range-i](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0908-smallest-range-i) |
 | [0920-number-of-music-playlists](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0920-number-of-music-playlists) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0455-assign-cookies](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0561-array-partition) |
+| [0670-maximum-swap](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0670-maximum-swap) |
 | [0881-boats-to-save-people](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0881-boats-to-save-people) |
 | [0991-broken-calculator](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0991-broken-calculator) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
