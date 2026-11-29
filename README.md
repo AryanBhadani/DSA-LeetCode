@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0041-first-missing-positive) |
 | [0053-maximum-subarray](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0053-maximum-subarray) |
+| [0137-single-number-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0198-house-robber) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0137-single-number-ii) |
 | [0191-number-of-1-bits](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0260-single-number-iii) |
 | [0342-power-of-four](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0342-power-of-four) |
