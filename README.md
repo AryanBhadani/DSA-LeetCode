@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0213-house-robber-ii) |
 | [0217-contains-duplicate](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0238-product-of-array-except-self) |
+| [0260-single-number-iii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0260-single-number-iii) |
 | [0377-combination-sum-iv](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0377-combination-sum-iv) |
 | [0416-partition-equal-subset-sum](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0416-partition-equal-subset-sum) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0191-number-of-1-bits](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0191-number-of-1-bits) |
+| [0260-single-number-iii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0260-single-number-iii) |
 | [0342-power-of-four](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0342-power-of-four) |
 | [3180-maximum-total-reward-using-operations-i](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3180-maximum-total-reward-using-operations-i) |
 ## Simulation
