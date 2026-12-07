@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0041-first-missing-positive) |
 | [0053-maximum-subarray](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0055-jump-game) |
 | [0137-single-number-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0152-maximum-product-subarray) |
@@ -79,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0152-maximum-product-subarray) |
@@ -359,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0055-jump-game) |
 | [0455-assign-cookies](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0455-assign-cookies) |
 | [0561-array-partition](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0561-array-partition) |
 | [0670-maximum-swap](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0670-maximum-swap) |
