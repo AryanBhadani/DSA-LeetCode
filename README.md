@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0045-jump-game-ii) |
 | [0046-permutations](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0055-jump-game) |
 | [0137-single-number-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0137-single-number-ii) |
@@ -303,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0047-permutations-ii) |
+| [0051-n-queens](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0051-n-queens) |
 | [0077-combinations](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0077-combinations) |
 | [0494-target-sum](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0494-target-sum) |
 ## Trie
@@ -448,4 +450,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2000-reverse-prefix-of-word](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2000-reverse-prefix-of-word) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
