@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0810-chalkboard-xor-game](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0810-chalkboard-xor-game) |
 | [0881-boats-to-save-people](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0881-boats-to-save-people) |
 | [0908-smallest-range-i](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0908-smallest-range-i) |
+| [0910-smallest-range-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0910-smallest-range-ii) |
 | [0983-minimum-cost-for-tickets](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0983-minimum-cost-for-tickets) |
 | [1035-uncrossed-lines](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1035-uncrossed-lines) |
 | [1049-last-stone-weight-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1049-last-stone-weight-ii) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0728-self-dividing-numbers](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0728-self-dividing-numbers) |
 | [0810-chalkboard-xor-game](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0810-chalkboard-xor-game) |
 | [0908-smallest-range-i](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0908-smallest-range-i) |
+| [0910-smallest-range-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0910-smallest-range-ii) |
 | [0920-number-of-music-playlists](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0920-number-of-music-playlists) |
 | [0991-broken-calculator](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0991-broken-calculator) |
 | [1025-divisor-game](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1025-divisor-game) |
@@ -358,6 +360,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0561-array-partition) |
 | [0881-boats-to-save-people](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0881-boats-to-save-people) |
+| [0910-smallest-range-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0910-smallest-range-ii) |
 | [1200-minimum-absolute-difference](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1200-minimum-absolute-difference) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -419,6 +422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0561-array-partition) |
 | [0670-maximum-swap](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0670-maximum-swap) |
 | [0881-boats-to-save-people](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0881-boats-to-save-people) |
+| [0910-smallest-range-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0910-smallest-range-ii) |
 | [0991-broken-calculator](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0991-broken-calculator) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
