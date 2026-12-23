@@ -127,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1911-maximum-alternating-subsequence-sum](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1911-maximum-alternating-subsequence-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [3180-maximum-total-reward-using-operations-i](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3180-maximum-total-reward-using-operations-i) |
 | [3693-climbing-stairs-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3693-climbing-stairs-ii) |
 ## Hash Table
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0740-delete-and-earn](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0740-delete-and-earn) |
 | [1512-number-of-good-pairs](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2262-total-appeal-of-a-string](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2367-number-of-arithmetic-triplets) |
 | [2404-most-frequent-even-element](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2404-most-frequent-even-element) |
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2000-reverse-prefix-of-word) |
+| [2262-total-appeal-of-a-string](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2262-total-appeal-of-a-string) |
 | [2278-percentage-of-letter-in-string](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2278-percentage-of-letter-in-string) |
 | [2506-count-pairs-of-similar-strings](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2506-count-pairs-of-similar-strings) |
 | [2942-find-words-containing-character](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2942-find-words-containing-character) |
