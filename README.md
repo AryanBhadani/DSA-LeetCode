@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0509-fibonacci-number) |
 | [0670-maximum-swap](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0670-maximum-swap) |
+| [0672-bulb-switcher-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0728-self-dividing-numbers](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0728-self-dividing-numbers) |
 | [0810-chalkboard-xor-game](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0810-chalkboard-xor-game) |
 | [0908-smallest-range-i](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0908-smallest-range-i) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0260-single-number-iii) |
 | [0342-power-of-four](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0342-power-of-four) |
+| [0672-bulb-switcher-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0672-bulb-switcher-ii) |
 | [0810-chalkboard-xor-game](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0810-chalkboard-xor-game) |
 | [2506-count-pairs-of-similar-strings](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2506-count-pairs-of-similar-strings) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -483,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0279-perfect-squares](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0279-perfect-squares) |
+| [0672-bulb-switcher-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0672-bulb-switcher-ii) |
 ## Bucket Sort
 |  |
 | ------- |
@@ -516,4 +519,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0406-queue-reconstruction-by-height](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0406-queue-reconstruction-by-height) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
