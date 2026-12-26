@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3467-transform-array-by-parity](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
 | [3693-climbing-stairs-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -159,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2670-find-the-distinct-difference-array](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2670-find-the-distinct-difference-array) |
 | [2956-find-common-elements-between-two-arrays](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2956-find-common-elements-between-two-arrays) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
+| [3842-toggle-light-bulbs](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Enumeration
 |  |
 | ------- |
@@ -240,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1929-concatenation-of-array](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Number Theory
 |  |
 | ------- |
@@ -383,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3180-maximum-total-reward-using-operations-i](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3180-maximum-total-reward-using-operations-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3467-transform-array-by-parity](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3467-transform-array-by-parity) |
+| [3842-toggle-light-bulbs](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/3842-toggle-light-bulbs) |
 ## Longest Common Subsequence
 |  |
 | ------- |
