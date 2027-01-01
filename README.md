@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0264-ugly-number-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0740-delete-and-earn](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0740-delete-and-earn) |
+| [0791-custom-sort-string](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0791-custom-sort-string) |
 | [1512-number-of-good-pairs](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1512-number-of-good-pairs) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2262-total-appeal-of-a-string](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2262-total-appeal-of-a-string) |
@@ -306,6 +307,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0647-palindromic-substrings) |
 | [0712-minimum-ascii-delete-sum-for-two-strings](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0712-minimum-ascii-delete-sum-for-two-strings) |
+| [0791-custom-sort-string](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0791-custom-sort-string) |
 | [1143-longest-common-subsequence](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1143-longest-common-subsequence) |
 | [1844-replace-all-digits-with-characters](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -374,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0506-relative-ranks) |
 | [0561-array-partition](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0561-array-partition) |
+| [0791-custom-sort-string](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0791-custom-sort-string) |
 | [0881-boats-to-save-people](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0881-boats-to-save-people) |
 | [0910-smallest-range-ii](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0910-smallest-range-ii) |
 | [1200-minimum-absolute-difference](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1200-minimum-absolute-difference) |
