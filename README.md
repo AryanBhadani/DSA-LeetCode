@@ -460,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0278-first-bad-version) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
@@ -539,4 +540,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0526-beautiful-arrangement](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0526-beautiful-arrangement) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/AryanBhadani/DSA-LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
